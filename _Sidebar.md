@@ -1,1 +1,1 @@
-1. [Inicio](https://github.com/boneless-chicken/Nugget-UI/wiki/Inicio)
+1. [Home](https://github.com/boneless-chicken/Nugget-UI/wiki)
