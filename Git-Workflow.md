@@ -61,3 +61,5 @@ Dicha aprobación se llama "Code Review", el cuál los encargados de revisar el 
 ### 5. Merge
 
 El proceso de merge es simple. Implica juntar 2 ramas a partir de un PR, no tiene mayor ciencia. Por convención solo se debería hacer merge de ramas a partir de un PR.
+
+> NOTA: Siempre que un PR de development sufre merge todas las ramas de features relacionadas deben ser cerradas. Solo se cierran ramas de features, el resto se mantienen abiertas y formas parte del git workflow.
